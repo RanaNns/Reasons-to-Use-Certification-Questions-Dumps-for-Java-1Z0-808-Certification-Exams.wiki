@@ -5,7 +5,7 @@ Before choosing the right material Candidate should make sure the credibility an
 Some people who have not heard or used Certification-Questions will obviously ask the same questions. Why Certification-Questions? They will get an answer in the next few moments because we will discuss in detail as to why Certification-Questions is powerful when preparing for a Java 1Z0-808.
 First of all, you need to know that Java certifications are some of the most in-demand credentials because of their importance to the IT domain. Especially, their Java Certification path is such an exciting career journey for IT professionals and this type of approach is highly used by companies worldwide. 
 
-![1Z0-808 dumps](https://www.certification-questions.com/static/assets/images/Java-dumps/1Z0-808-dumps.png)
+![1Z0-808 dumps](https://www.certification-questions.com/static/assets/images/java-dumps/1Z0-808-dumps.png)
 
 Due to such importance, there is no question why large corporations and even medium-sized businesses make use of data virtualization in their everyday dealings. Now, you got an idea about this topic, let’s get back to the real question. Why Certification-Questions?
 
